@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/060c1965-0924-4b47-b396-a60cdba509de) 
+![image](https://github.com/user-attachments/assets/db95c2d8-5700-4600-a664-c69f2b94660c) 
 ## 엔티티 간 연관관계 
 ### User ↔ Order
 
@@ -28,10 +28,21 @@
 ### **OrderProduct → Product**
 
 - 관계 : N:1 단방향 
-- 주문 시, 상품 정보를 참조하기만 하면 됨. 반대로 상품 입장에서는 어떤 주문에 포함되었는지 알 필요는 없으므로 단방향 참조.
+- 주문 시, 상품 정보를 참조하기만 하면 됨. 반대로 상품 입장에서는 어떤 주문에 포함되었는지 알 필요는 없음.
 
 ### **Product ↔ ProductInfo**
 
 - **관계**: 1:N 양방향
 - **이유**: 하나의 상품(Product)은 여러 상세 정보(ProductInfo)를 가질 수 있음. 예를 들어, "티셔츠" 상품이 있다면, 각기 다른 사이즈(S, M, L)와 색상(빨강, 파랑, 검정)이 있을 수 있음.
 - 상품과 상품 상세 정보는 서로를 확인할 일이 많으므로 양방향 참조.
+
+### Cart → CartProduct  
+
+- **관계**: 1:N 단방향 
+- **이유**: 하나의 장바구니에는 여러개의 CartProduct가 들어감. 
+- 장바구니에 담긴 상품 리스트는 자주 조회 됨. 상품들은 자신이 어떤 장바구니에 속하는지 조회 할 필요 없음. 
+
+### CartProduct → Products :  
+- **관계**: N:1, 단방향
+- **이유**: 여러개의 CartProduct가 하나의 상품을 참조함.
+- CartProduct는 어떤 상품을 가졌는지 알아야 하지만, 상품은 자신이 속한 CartProduct를 알 필요 없음. 
