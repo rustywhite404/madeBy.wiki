@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/5dd03c66-c31a-49ee-ac6e-3e59ae143d60) 
+![image](https://github.com/user-attachments/assets/8fd68c20-4c77-41db-b7fc-71d7172386de) 
 ## 엔티티 간 연관관계 
 ### User ↔ Order
 
