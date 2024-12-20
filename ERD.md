@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/db95c2d8-5700-4600-a664-c69f2b94660c) 
+![image](https://github.com/user-attachments/assets/ad54a89b-d6e8-4eaa-9083-be56b656db53) 
 ## 엔티티 간 연관관계 
 ### User ↔ Order
 
@@ -25,16 +25,10 @@
 - **이유**: 하나의 주문에 여러 상품이 포함될 수 있고, 하나의 상품이 여러 주문에 포함될 수 있음.
 - 주문의 입장에서 어떤 상품을 구매했는지 알아야 함, 상품은 자신이 어떤 주문에 포함되어 있는지 알 필요 없음.
 
-### **OrderProduct → Product**
-
-- 관계 : N:1 단방향 
-- 주문 시, 상품 정보를 참조하기만 하면 됨. 반대로 상품 입장에서는 어떤 주문에 포함되었는지 알 필요는 없음.
-
-### **Product ↔ ProductInfo**
-
-- **관계**: 1:N 양방향
-- **이유**: 하나의 상품(Product)은 여러 상세 정보(ProductInfo)를 가질 수 있음. 예를 들어, "티셔츠" 상품이 있다면, 각기 다른 사이즈(S, M, L)와 색상(빨강, 파랑, 검정)이 있을 수 있음.
-- 상품과 상품 상세 정보는 서로를 확인할 일이 많으므로 양방향 참조.
+### Orders ↔ OrderProductSnapshot
+관계: 1:N 단방향 (Orders → OrderProductSnapshot)
+이유: 하나의 주문은 여러 상품 스냅샷을 포함할 수 있음. 주문 당시의 상품 정보를 독립적으로 관리하기 위해 스냅샷 테이블을 사용함.
+Orders는 스냅샷을 통해 주문 상품 정보를 참조하며, 스냅샷은 주문의 일부로만 존재하므로 단방향.
 
 ### Cart → CartProduct  
 
