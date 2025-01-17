@@ -1,7 +1,4 @@
-## Elastic search에서 한글 형태소 단위 검색 설정
-
-
-<details><summary> 설정 정리 
+<details><summary> 사전 설정 
 </summary>  
 
  - 한글 형태소 분석기인 nori가 설치되어 있지 않을 경우 플러그인을 수동으로 설치한다.  
