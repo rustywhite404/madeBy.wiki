@@ -13,7 +13,7 @@
 - [✔️ Redis 역직렬화 문제](Redis-역직렬화-문제)  
 - [✔️ JPA N+1 문제](JPA-N+1-문제)  
 - [✔️ Circuit Breaker, Exception 필터링 문제](Circuit-Breaker,-Exception-필터링-문제)  
-- [✔️ Jackson 직렬화/역직렬화 순환 참조 문제](Jackson-직렬화/역직렬화-순환-참조-문제)  
+- [✔️ Jackson 직렬화/역직렬화 순환 참조 문제](Jackson-직렬화,-역직렬화-순환-참조-문제)  
 - [✔️ AccessToken 관련 문제](AccessToken-관련-문제)  
 - [✔️ nGrinder 테스트 환경 문제](nGrinder-테스트-환경-문제)  
 
