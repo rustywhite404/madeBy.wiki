@@ -1,3 +1,8 @@
+## 1. MSA 구조(Refactor) 
+각 서비스는 개별 DB를 사용하며, FK 대신 Feing Client 또는 메시징(Kafka) 기반 통신을 활용.  
+![image](https://i.imgur.com/dzfTh9g.png) 
+
+## 2. 모놀리식 구조(Legacy)   
 ![image](https://github.com/user-attachments/assets/ad54a89b-d6e8-4eaa-9083-be56b656db53) 
 ## 엔티티 간 연관관계 
 ### User ↔ Order
