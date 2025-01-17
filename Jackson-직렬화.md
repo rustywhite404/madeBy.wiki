@@ -1,7 +1,8 @@
 ### 문제 상황
 
 Cart, Product 관련 Dto들 내부에 fromEntity를 만들어뒀더니 순환참조 문제가 발생해서 구조를 바꾸느라 애를 먹었다.  
-→ 정확히는 fromEntity를 만들어 놓은 것 자체가 문제인 게 아니라, 엔티티 간 연관 관계를 제대로 고려하지 않고 변환하려 했기 때문이다.   
+> 정확히는 fromEntity를 만들어 놓은 것 자체가 문제인 게 아니라,  
+엔티티 간 연관 관계를 제대로 고려하지 않고 변환하려 했기 때문이다.   
 
 ```java
 // as-is (CartProductsDto)
@@ -19,7 +20,7 @@ public static CartProductsDto fromEntity(CartProduct cartProduct) {
 }
 ```
 
-예를 들어 위 코드에서 CartProduct → ProductInfo → Products → (양방향 필드) → ProductInfo 라는 식으로 연쇄 접근이 이뤄질 경우, 
+예를 들어 위 코드에서 CartProduct → ProductInfo → Products → (양방향 필드) → ProductInfo 라는 식으로 연쇄 접근이 이뤄질 경우,  
 **엔티티 간 양방향 매핑**이 걸려 있으면 Jackson에서 순환참조 문제가 생길 수 있다. 
 
 ---
