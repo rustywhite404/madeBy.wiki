@@ -1,11 +1,21 @@
 # 📖 Wiki Home
 [🏠 Home](Home)
 
-## 📌 기술적 의사결정
-- [✔️ Elastic search 한글 형태소 단위 검색](Elastic-search-한글-형태소-단위-검색)
+## 📌 기술적 의사결정  
+- [✔️ 선착순 구매 시스템 설계 시 재고 수량 표기법](선착순-구매-시스템-설계-시-재고-수량-표기법)  
+- [✔️ 예상 가능한 유저 불편목록과 중요도 결정](예상-가능한-유저-불편목록과-중요도-결정)  
+- [✔️ 모듈 간 통신 시 Feign Client vs. Kafka 기술 스택 결정](모듈-간-통신-시-Feign-Client-vs.-Kafka-기술-스택-결정)  
+- [✔️ 내부 캐시 ehCache vs. Caffeine 기술 스택 결정](내부-캐시-ehCache-vs.-Caffeine-기술-스택-결정)  
+- [✔️ Elastic search 한글 형태소 단위 검색 설정](Elastic-search-한글-형태소-단위-검색-설정)  
 
 ## 🐞 트러블슈팅
-- [✔️ 동시성 제어를 위한 시도](동시성-제어를-위한-시도)
+- [✔️ 동시성 제어를 위한 시도](동시성-제어를-위한-시도)  
+- [✔️ Redis 역직렬화 문제](Redis-역직렬화-문제)  
+- [✔️ JPA N+1 문제](JPA-N+1-문제)  
+- [✔️ Circuit Breaker, Exception 필터링 문제](Circuit-Breaker,-Exception-필터링-문제)  
+- [✔️ Jackson 직렬화/역직렬화 과정에서 발생한 순환 참조](Jackson-직렬화/역직렬화-과정에서-발생한-순환-참조)  
+- [✔️ AccessToken 관련 문제](AccessToken-관련-문제)  
+- [✔️ nGrinder와-K6로-테스트-중-생긴-문제-해결](nGrinder와-K6로-테스트-중-생긴-문제-해결)  
 
 ## 📊 성능 개선
 - [🚀 주요 성능 개선 내역 & 테스트 전후 비교](주요-성능-개선-내역-&-테스트-전후-비교)
