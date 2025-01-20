@@ -25,5 +25,4 @@
 - [📜 System Architecture](System-Architecture)  
 - [📜 Sequence Diagram](Sequence-Diagram)  
 - [📜 API 명세서](https://documenter.getpostman.com/view/22818248/2sAYJ3FhBW#intro)  
-- [📁 폴더 구조도](폴더-구조도)
 - [⚙️ 프로젝트 환경 설정 및 실행 가이드](프로젝트-환경-설정-및-실행-가이드)
